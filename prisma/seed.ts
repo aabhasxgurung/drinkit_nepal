@@ -5,32 +5,24 @@ const prisma = new PrismaClient();
 // ── Cloudinary asset map ──────────────────────────────────────────────────────
 const C = {
   // Brand logos
-  hapusaLogo:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/hapusalogo_dkzogh.png",
   sulaLogo:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/sulalogo_p0vtn9.png",
   whistlerLogo:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/whistler_n5mlx3.png",
   luxardoLogo:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/Luxardologo_xfui74.png",
-  greaterThanLogo:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/greaterThanFeatured_onn79k.jpg",
 
   // Carousel
   carousel1:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/featuredHapusa_hbrchu.jpg",
+    "https://res.cloudinary.com/dvhoi2xg1/image/upload/carousel3_draf1u.jpg",
   carousel2:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/greaterThanFeatured_onn79k.jpg",
+    "https://res.cloudinary.com/dvhoi2xg1/image/upload/Maraschino-Cherries_kbcgys.jpg",
   carousel3:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/carousel3_draf1u.jpg",
   carousel4:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/Maraschino-Cherries_kbcgys.jpg",
 
   // Product bottles
-  hapusaBottle:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1778820669/hapusa_odr7kb.png",
-  greaterThanBottle:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1778820669/gt_mdyr5s.png",
   whistlerBottle:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/whistlerbottle_tmoco5.png",
   cheninBlanc:
@@ -115,11 +107,11 @@ const C = {
   caDelLagoCabernet:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1785051067/CA_DEL_LAGO_cabernet_sauvignon_cznqni.png",
 
+  luxardoGin: "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1796463586/luxardo_london_dry_gin_g0gopd.png",
+  bitterBianco: "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1796463586/43308934598627314809703447808805305471819_muvwjg.png",
+  delSanto: "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1796463586/Del-Santo-24LUX3752-B_t1lgna.webp",
+
   // Featured / hero images
-  featHapusa:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/featuredHapusa_hbrchu.jpg",
-  featGreaterThan:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/greaterThanFeatured_onn79k.jpg",
   featWhistler:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1775727766/featured_whistler_rmxvbs.jpg",
   featMaraschino:
@@ -133,25 +125,7 @@ const C = {
   featShiraz:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/shirazFeature_xvbze8.jpg",
 
-  // Background / lifestyle
-  hapusaBg:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/Hapusa-Gin-lifestyle_deed4m.jpg",
-
   // Cocktail images
-  himalayanNegroni:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/himalyannegroni_s0c5gm.jpg",
-  apricotSmash:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/apricot-smash_bqvrcc.jpg",
-  gimlet: "https://res.cloudinary.com/dvhoi2xg1/image/upload/gimlet_qu8t53.jpg",
-  nySour: "https://res.cloudinary.com/dvhoi2xg1/image/upload/nysour_noqnv3.jpg",
-  southside:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/southside_tnjqxv.jpg",
-  greaterMartini:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/greatermartini_ygjo1i.png",
-  ginBasil:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/ginbasil_euod0s.png",
-  saltyDog:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/saltydog_xm8nfa.png",
   aviation:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/aviation_pktxrb.jpg",
   negroni:
@@ -214,14 +188,6 @@ const C = {
 // ── Brands ────────────────────────────────────────────────────────────────────
 const brands = [
   {
-    slug: "hapusa",
-    name: "Hapusa",
-    logo: C.hapusaLogo,
-    description:
-      "Premium Indian Craft Gin distilled with foraged Himalayan botanicals.",
-    country: "India",
-  },
-  {
     slug: "sula",
     name: "Sula",
     logo: C.sulaLogo,
@@ -241,13 +207,6 @@ const brands = [
     logo: C.luxardoLogo,
     description: "Family-owned Italian liqueur house producing since 1821.",
     country: "Italy",
-  },
-  {
-    slug: "greater-than",
-    name: "Greater Than",
-    logo: C.greaterThanLogo,
-    description: "India's first London Dry Gin, copper pot distilled in Goa.",
-    country: "India",
   },
   {
     slug: "merrys",
@@ -301,76 +260,7 @@ const brands = [
 
 // ── Products ──────────────────────────────────────────────────────────────────
 const products = [
-  // ── Hapusa ─────────────────────────────────────────────────────────────────
-  {
-    slug: "hapusa-himalayan-dry-gin",
-    name: "Hapusa Himalayan Dry Gin",
-    brandSlug: "hapusa",
-    category: "gin",
-    description:
-      "Hapusa is a premium Himalayan dry gin, distilled with foraged botanicals found close to the snowline. Juniper, known as Hapusa in Sanskrit, gives this gin its name and its wild, piney character. Each bottle is a portrait of the Himalayas.",
-    image: C.hapusaBottle,
-    featuredImage: C.featHapusa,
-    backgroundImage: C.hapusaBg,
-    volume: "700ml",
-    alcoholPercentage: "43% ABV",
-    country: "India",
-    region: "Himachal Pradesh & Goa, India",
-    flavors:
-      "Himalayan Juniper, Coriander Seeds, Turmeric, Ginger, Gondhoraj Lime, Cardamom, Raw Mango, Almond",
-    tastingNotes:
-      "Pine forests and wildflowers on the nose with a distinctly earthy Himalayan quality. The palate brings bold juniper, tart raw mango, and a warming ginger heat. Long, delicately spiced finish with lingering piney juniper.",
-    servingSuggestion:
-      "Best served neat from the freezer to let the botanicals open up slowly. In a G&T, pair with a slice of raw mango, a sprig of rosemary, and quality Indian tonic.",
-    priceWholesale: 6818,
-    priceMrp: 7500,
-    awards: [
-      "95 Points - IWSC",
-      "Gold - SIP Awards",
-      "Gold - Bartender Spirits Awards",
-    ],
-    pairings: [],
-    highlights: [
-      "Himalayan juniper foraged close to the snowline",
-      "Eight botanicals sourced across the terroirs of India",
-      "Distilled in small batches in Goa",
-    ],
-    isFeatured: true,
-    featuredOrder: 0,
-  },
 
-  // ── Greater Than ───────────────────────────────────────────────────────────
-  {
-    slug: "greater-than-london-dry-gin",
-    name: "Greater Than London Dry Gin",
-    brandSlug: "greater-than",
-    category: "gin",
-    description:
-      "India's first craft gin. A classic London Dry made in a copper pot still with nine botanicals sourced from India and around the world, juniper from Macedonia, orange peel from Spain, angelica root from Germany, and the rest from India. Fresh citrus over a clean juniper backbone, built for the Martini glass as much as the highball.",
-    image: C.greaterThanBottle,
-    featuredImage: C.featGreaterThan,
-    volume: "700ml",
-    alcoholPercentage: "40% ABV",
-    country: "India",
-    region: "Goa, India",
-    flavors:
-      "Juniper Berries, Coriander Seeds, Almond, Angelica Root, Fennel, Lemongrass, Orange Peel, Chamomile, Ginger",
-    tastingNotes:
-      "Clean juniper and fresh lemon peel on the nose, with a soft floral note from chamomile. Bright citrus and coriander lead on the palate, giving way to a warm, clean ginger finish.",
-    servingSuggestion:
-      "Ideal in a classic Martini with dry vermouth and a lemon twist. In a G&T, keep it simple, quality Indian tonic and a long strip of lemon peel.",
-    priceWholesale: 4800,
-    priceMrp: 5280,
-    awards: [],
-    pairings: [],
-    highlights: [
-      "India's first craft gin",
-      "Made in a copper pot still",
-      "Nine botanicals from India and around the world",
-    ],
-    isFeatured: true,
-    featuredOrder: 1,
-  },
 
   // ── The Whistler ───────────────────────────────────────────────────────────
   {
@@ -1062,6 +952,83 @@ const products = [
     ],
   },
 
+  // ── Luxardo gin, bianco & herbal ─────────────────────────────────────────
+  {
+    slug: "luxardo-london-dry-gin",
+    name: "Luxardo London Dry Gin",
+    brandSlug: "luxardo",
+    category: "gin",
+    description:
+      "A premium Italian London Dry Gin from the house that has been distilling in the Veneto since 1821. Classic juniper-led structure with bright citrus and a clean, dry finish, made for the Martini and the Negroni alike.",
+    image: C.luxardoGin,
+    volume: "750ml",
+    alcoholPercentage: "39.9% ABV",
+    country: "Italy",
+    region: "Torreglia, Padova, Italy",
+    flavors: "Juniper, Coriander, Lemon Peel, Orange Peel, Angelica Root",
+    tastingNotes:
+      "Fresh juniper and citrus peel on the nose. Dry and crisp on the palate, with coriander spice and a light floral lift. Clean, long, gently peppery finish.",
+    servingSuggestion:
+      "Stir into a classic Dry Martini or build a Negroni with Luxardo Bitter Rosso. In a G&T, serve with premium tonic and a twist of lemon.",
+    awards: [],
+    pairings: [],
+    highlights: [
+      "Premium Italian London Dry Gin",
+      "From a family distillery producing since 1821",
+      "Pairs naturally with Luxardo Bitter for an all-Luxardo Negroni",
+    ],
+    isFeatured: true,
+    featuredOrder: 0,
+  },
+  {
+    slug: "luxardo-bitter-bianco",
+    name: "Luxardo Bitter Bianco",
+    brandSlug: "luxardo",
+    category: "liqueur",
+    description:
+      "A clear Italian bitter, the white counterpart to Luxardo Bitter Rosso. Bitter herbs, roots, and citrus give it the same aperitivo backbone without the red color, the natural base for a White Negroni.",
+    image: C.bitterBianco,
+    volume: "750ml",
+    alcoholPercentage: "30% ABV",
+    country: "Italy",
+    region: "Torreglia, Padova, Italy",
+    flavors: "Bitter Herbs, Wormwood, Citrus Peel, Gentian, Rhubarb",
+    tastingNotes:
+      "Crystal clear with a herbal, citrus-peel aroma. Bittersweet on the palate, with wormwood and gentian balanced by soft citrus. Dry, lingering bitter finish.",
+    servingSuggestion:
+      "The base of a White Negroni with gin and dry vermouth. Also excellent long over ice with tonic or soda and a lemon twist.",
+    awards: [],
+    pairings: [],
+    highlights: [
+      "Clear bitter, the white sibling of Bitter Rosso",
+      "Built for the White Negroni",
+    ],
+  },
+  {
+    slug: "luxardo-del-santo",
+    name: "Luxardo Del Santo",
+    brandSlug: "luxardo",
+    category: "liqueur",
+    description:
+      "A premium Italian green herbal liqueur. Del Santo draws on a blend of herbs and botanicals for a vivid, aromatic liqueur that works as a digestif or as a bold cocktail modifier.",
+    image: C.delSanto,
+    volume: "750ml",
+    alcoholPercentage: "40% ABV",
+    country: "Italy",
+    region: "Torreglia, Padova, Italy",
+    flavors: "Alpine Herbs, Mint, Anise, Citrus, Honeyed Sweetness",
+    tastingNotes:
+      "Vivid green. Intensely herbal on the nose with mint and anise. Sweet and aromatic on the palate, with a warm, lingering herbal finish.",
+    servingSuggestion:
+      "Serve chilled as a digestif, or use as the herbal liqueur in a Last Word or other classic green-liqueur cocktails.",
+    awards: [],
+    pairings: [],
+    highlights: [
+      "Premium Italian green herbal liqueur",
+      "Versatile as a digestif or cocktail modifier",
+    ],
+  },
+
   // ── Merry's ────────────────────────────────────────────────────────────────
   {
     slug: "merrys-irish-cream",
@@ -1486,196 +1453,6 @@ const cocktails: Array<{
   ingredients: IngredientInput[];
 }> = [
   {
-    slug: "himalayan-negroni",
-    title: "Himalayan Negroni",
-    description:
-      "A mountain twist on the Italian aperitivo classic, featuring Timbur-infused Hapusa Gin for a subtle Himalayan numbing sensation alongside Luxardo Bitter Rosso and sweet vermouth.",
-    imageUrl: C.himalayanNegroni,
-    difficulty: CocktailDifficulty.Advanced,
-    category: "Modern",
-    base: "Hapusa",
-    method: "Stir",
-    garnish: "Orange peel",
-    isFeatured: true,
-    featuredOrder: 0,
-    ingredients: [
-      {
-        amount: "30ml",
-        name: "Hapusa Gin (Timbur-infused)",
-        productSlug: "hapusa-himalayan-dry-gin",
-        order: 0,
-      },
-      { amount: "15ml", name: "Sweet Vermouth", order: 1 },
-      { amount: "15ml", name: "Luxardo Bitter Rosso", order: 2 },
-    ],
-  },
-  {
-    slug: "apricot-smash",
-    title: "Apricot Smash",
-    description:
-      "A fruity, refreshing smash that pairs Hapusa Gin with apricot jam, fresh apple juice, and lime for a boldly seasonal serve.",
-    imageUrl: C.apricotSmash,
-    difficulty: CocktailDifficulty.Medium,
-    category: "Modern",
-    base: "Hapusa",
-    method: "Shake",
-    garnish: "Dried apricot, mint sprig",
-    isFeatured: true,
-    featuredOrder: 1,
-    ingredients: [
-      {
-        amount: "50ml",
-        name: "Hapusa Gin",
-        productSlug: "hapusa-himalayan-dry-gin",
-        order: 0,
-      },
-      { amount: "2 bar spoons", name: "Apricot jam", order: 1 },
-      { amount: "30ml", name: "Apple juice", order: 2 },
-      { amount: "15ml", name: "Lime juice", order: 3 },
-      { amount: "5–7 leaves", name: "Fresh mint", order: 4 },
-    ],
-  },
-  {
-    slug: "himalayan-gimlet",
-    title: "Himalayan Gimlet",
-    description:
-      "A crisp, citrusy classic reinvented with Hapusa Gin, perfect balance of sweet and sour with the gin's wild botanicals at the center.",
-    imageUrl: C.gimlet,
-    difficulty: CocktailDifficulty.Easy,
-    category: "Classic",
-    base: "Hapusa",
-    method: "Shake, fine strain",
-    garnish: "Lime wheel",
-    isFeatured: true,
-    featuredOrder: 2,
-    ingredients: [
-      {
-        amount: "60ml",
-        name: "Hapusa Gin",
-        productSlug: "hapusa-himalayan-dry-gin",
-        order: 0,
-      },
-      { amount: "20ml", name: "Simple syrup", order: 1 },
-      { amount: "20ml", name: "Fresh lime juice", order: 2 },
-    ],
-  },
-  {
-    slug: "ny-sour",
-    title: "NY Sour",
-    description:
-      "A sophisticated gin sour with Hapusa at the base, finished with a red wine float for a striking two-tone visual and a complex flavour profile.",
-    imageUrl: C.nySour,
-    difficulty: CocktailDifficulty.Medium,
-    category: "Classic",
-    base: "Hapusa",
-    method: "Shake",
-    garnish: "Red wine float",
-    isFeatured: true,
-    featuredOrder: 3,
-    ingredients: [
-      {
-        amount: "50ml",
-        name: "Hapusa Gin",
-        productSlug: "hapusa-himalayan-dry-gin",
-        order: 0,
-      },
-      { amount: "20ml", name: "Simple syrup", order: 1 },
-      { amount: "20ml", name: "Fresh lemon juice", order: 2 },
-      { amount: "Float", name: "Red wine", order: 3 },
-    ],
-  },
-  {
-    slug: "southside",
-    title: "Southside",
-    description:
-      "Often called a mojito for gin lovers. Fresh mint, lime, and Greater Than Gin, simple, clean, and endlessly refreshing.",
-    imageUrl: C.southside,
-    difficulty: CocktailDifficulty.Medium,
-    category: "Classic",
-    base: "Greater Than",
-    method: "Shake and fine strain",
-    garnish: "Mint leaf",
-    isFeatured: true,
-    featuredOrder: 4,
-    ingredients: [
-      {
-        amount: "50ml",
-        name: "Greater Than London Dry Gin",
-        productSlug: "greater-than-london-dry-gin",
-        order: 0,
-      },
-      { amount: "20ml", name: "Fresh lime juice", order: 1 },
-      { amount: "15ml", name: "Simple syrup", order: 2 },
-      { amount: "6–8 leaves", name: "Fresh mint", order: 3 },
-    ],
-  },
-  {
-    slug: "greater-martini",
-    title: "Greater Martini",
-    description:
-      "The quintessential gin cocktail, clean and elegant. Greater Than's botanicals shine with just a touch of dry vermouth and a lemon twist.",
-    imageUrl: C.greaterMartini,
-    difficulty: CocktailDifficulty.Easy,
-    category: "Classic",
-    base: "Greater Than",
-    method: "Stir",
-    garnish: "Lemon peel",
-    ingredients: [
-      {
-        amount: "60ml",
-        name: "Greater Than London Dry Gin",
-        productSlug: "greater-than-london-dry-gin",
-        order: 0,
-      },
-      { amount: "10ml", name: "Dry vermouth", order: 1 },
-    ],
-  },
-  {
-    slug: "greater-gin-basil-smash",
-    title: "Greater Gin Basil Smash",
-    description:
-      "Vibrant and herbal. Muddled fresh basil releases a peppery aroma that complements the clean juniper and citrus notes of Greater Than perfectly.",
-    imageUrl: C.ginBasil,
-    difficulty: CocktailDifficulty.Medium,
-    category: "Modern Classic",
-    base: "Greater Than",
-    method: "Shake",
-    garnish: "Basil sprig",
-    ingredients: [
-      {
-        amount: "60ml",
-        name: "Greater Than London Dry Gin",
-        productSlug: "greater-than-london-dry-gin",
-        order: 0,
-      },
-      { amount: "15ml", name: "Fresh lime juice", order: 1 },
-      { amount: "15ml", name: "Simple syrup", order: 2 },
-      { amount: "8–10 leaves", name: "Fresh basil", order: 3 },
-    ],
-  },
-  {
-    slug: "greater-salty-dog",
-    title: "Greater Salty Dog",
-    description:
-      "Tangy and savory, grapefruit juice, hibiscus syrup, and Greater Than Gin in a salt-rimmed glass. One of the most underrated gin serves.",
-    imageUrl: C.saltyDog,
-    difficulty: CocktailDifficulty.Easy,
-    category: "Classic",
-    base: "Greater Than",
-    method: "Shake",
-    garnish: "Grapefruit slice, salt rim",
-    ingredients: [
-      {
-        amount: "45ml",
-        name: "Greater Than London Dry Gin",
-        productSlug: "greater-than-london-dry-gin",
-        order: 0,
-      },
-      { amount: "90ml", name: "Fresh grapefruit juice", order: 1 },
-      { amount: "20ml", name: "Hibiscus syrup", order: 2 },
-    ],
-  },
-  {
     slug: "hemingway-special",
     title: "Hemingway Special",
     description:
@@ -1738,11 +1515,12 @@ const cocktails: Array<{
     base: "Maraschino Originale",
     method: "Shake and double strain",
     garnish: "Lemon zest, Luxardo cherry",
+    isFeatured: true,
+    featuredOrder: 1,
     ingredients: [
       {
         amount: "45ml",
-        name: "Greater Than London Dry Gin",
-        productSlug: "greater-than-london-dry-gin",
+        name: "London Dry Gin",
         order: 0,
       },
       {
@@ -1768,8 +1546,7 @@ const cocktails: Array<{
     ingredients: [
       {
         amount: "45ml",
-        name: "Greater Than London Dry Gin",
-        productSlug: "greater-than-london-dry-gin",
+        name: "London Dry Gin",
         order: 0,
       },
       { amount: "20ml", name: "Fresh lemon juice", order: 1 },
@@ -1793,11 +1570,12 @@ const cocktails: Array<{
     base: "Cherry Liqueur",
     method: "Stir",
     garnish: "Lemon zest, Luxardo cherry",
+    isFeatured: true,
+    featuredOrder: 2,
     ingredients: [
       {
         amount: "45ml",
-        name: "Greater Than London Dry Gin",
-        productSlug: "greater-than-london-dry-gin",
+        name: "London Dry Gin",
         order: 0,
       },
       {
@@ -1823,8 +1601,7 @@ const cocktails: Array<{
     ingredients: [
       {
         amount: "45ml",
-        name: "Greater Than London Dry Gin",
-        productSlug: "greater-than-london-dry-gin",
+        name: "London Dry Gin",
         order: 0,
       },
       {
@@ -1874,11 +1651,12 @@ const cocktails: Array<{
     base: "Triple Sec",
     method: "Shake and strain",
     garnish: "Lemon zest",
+    isFeatured: true,
+    featuredOrder: 3,
     ingredients: [
       {
         amount: "60ml",
-        name: "Greater Than London Dry Gin",
-        productSlug: "greater-than-london-dry-gin",
+        name: "London Dry Gin",
         order: 0,
       },
       {
@@ -1923,11 +1701,12 @@ const cocktails: Array<{
     base: "Luxardo Bitter",
     method: "Build over ice",
     garnish: "Orange peel",
+    isFeatured: true,
+    featuredOrder: 0,
     ingredients: [
       {
         amount: "40ml",
-        name: "Greater Than London Dry Gin",
-        productSlug: "greater-than-london-dry-gin",
+        name: "London Dry Gin",
         order: 0,
       },
       {
@@ -2045,6 +1824,8 @@ const cocktails: Array<{
     base: "Luxardo Aperitivo",
     method: "Build over ice",
     garnish: "Orange wheel",
+    isFeatured: true,
+    featuredOrder: 4,
     ingredients: [
       {
         amount: "60ml",
@@ -2095,8 +1876,7 @@ const cocktails: Array<{
     ingredients: [
       {
         amount: "45ml",
-        name: "Greater Than London Dry Gin",
-        productSlug: "greater-than-london-dry-gin",
+        name: "London Dry Gin",
         order: 0,
       },
       {
@@ -2174,7 +1954,7 @@ const amritCocktails: AmritCocktailInput[] = [
   {
     slug: "summer-scandal",
     title: "Summer Scandal",
-    base: "Greater Than",
+    base: "Gin",
     method: "Shake and double strain",
     garnish: "3 drops basil oil",
     difficulty: CocktailDifficulty.Easy,
@@ -2185,8 +1965,7 @@ const amritCocktails: AmritCocktailInput[] = [
     ingredients: [
       {
         amount: "45ml",
-        name: "Strawberry Infused Greater Than Gin",
-        productSlug: "greater-than-london-dry-gin",
+        name: "Strawberry Infused Gin",
         order: 0,
       },
       { amount: "20ml", name: "Dry Vermouth", order: 1 },
@@ -2197,19 +1976,18 @@ const amritCocktails: AmritCocktailInput[] = [
   {
     slug: "under-the-fig-tree",
     title: "Under The Fig Tree",
-    base: "Hapusa",
+    base: "Gin",
     method: "Batched & stirred",
     garnish: "Fig leaf circle & orange zest",
     difficulty: CocktailDifficulty.Medium,
     category: "Signature",
     description:
-      "Fig leaf infused Hapusa meets toasted coconut Luxardo Bitter Rosso, a deeply aromatic, contemplative serve.",
+      "Fig leaf infused gin meets toasted coconut Luxardo Bitter Rosso, a deeply aromatic, contemplative serve.",
     imageUrl: C.underTheFigTree,
     ingredients: [
       {
         amount: "45ml",
-        name: "Fig Leaf Infused Hapusa Himalayan Dry Gin",
-        productSlug: "hapusa-himalayan-dry-gin",
+        name: "Fig Leaf Infused Gin",
         order: 0,
       },
       {
@@ -2265,19 +2043,18 @@ const amritCocktails: AmritCocktailInput[] = [
   {
     slug: "oh-mami",
     title: "Oh Mami",
-    base: "Hapusa",
+    base: "Gin",
     method: "Batched and stirred",
     garnish: "Burnt cherry tomatoes",
     difficulty: CocktailDifficulty.Advanced,
     category: "Signature",
     description:
-      "A clarified, umami-forward cocktail, Hapusa meets tomato, fig, timmur and milk for an unforgettable savoury serve.",
+      "A clarified, umami-forward cocktail, gin meets tomato, fig, timmur and milk for an unforgettable savoury serve.",
     imageUrl: C.ohMami,
     ingredients: [
       {
         amount: "50ml",
-        name: "Hapusa Himalayan Dry Gin",
-        productSlug: "hapusa-himalayan-dry-gin",
+        name: "Gin",
         order: 0,
       },
       { amount: "22.5ml", name: "Fig & Timmur Cordial", order: 1 },
@@ -2319,7 +2096,7 @@ const amritCocktails: AmritCocktailInput[] = [
   {
     slug: "purple-tease",
     title: "Purple Tease",
-    base: "Greater Than",
+    base: "Gin",
     method: "Shake",
     garnish: "Lavender",
     difficulty: CocktailDifficulty.Easy,
@@ -2330,8 +2107,7 @@ const amritCocktails: AmritCocktailInput[] = [
     ingredients: [
       {
         amount: "60ml",
-        name: "Lavender Infused Greater Than London Dry Gin",
-        productSlug: "greater-than-london-dry-gin",
+        name: "Lavender Infused London Dry Gin",
         order: 0,
       },
       { amount: "20ml", name: "Orange Oleo Saccharum", order: 1 },
@@ -2344,19 +2120,18 @@ const amritCocktails: AmritCocktailInput[] = [
   {
     slug: "smoke-and-dust",
     title: "Smoke & Dust",
-    base: "Hapusa",
+    base: "Gin",
     method: "Shake and strain",
     garnish: "Smoked orange peel",
     difficulty: CocktailDifficulty.Advanced,
     category: "Signature",
     description:
-      "Hapusa and Sangue Morlacco lifted with liquid smoke and orange, a theatrical, complex cocktail with depth.",
+      "Gin and Sangue Morlacco lifted with liquid smoke and orange, a theatrical, complex cocktail with depth.",
     imageUrl: C.smokeAndDust,
     ingredients: [
       {
         amount: "20ml",
-        name: "Hapusa Himalayan Dry Gin",
-        productSlug: "hapusa-himalayan-dry-gin",
+        name: "Gin",
         order: 0,
       },
       {
@@ -2445,6 +2220,39 @@ const contactInfo = [
 // ── Main ──────────────────────────────────────────────────────────────────────
 async function main() {
   console.log("🌱 Seeding database…");
+
+  // ── Removed brands (seed only upserts, so delete leftovers) ───────────────
+  console.log("  → Removing Hapusa & Greater Than");
+  const removedProductSlugs = [
+    "hapusa-himalayan-dry-gin",
+    "greater-than-london-dry-gin",
+  ];
+  await prisma.cocktail.deleteMany({
+    where: {
+      slug: {
+        in: [
+          "himalayan-negroni",
+          "apricot-smash",
+          "himalayan-gimlet",
+          "ny-sour",
+          "southside",
+          "greater-martini",
+          "greater-gin-basil-smash",
+          "greater-salty-dog",
+        ],
+      },
+    },
+  });
+  await prisma.cocktailIngredient.updateMany({
+    where: { product: { slug: { in: removedProductSlugs } } },
+    data: { productId: null },
+  });
+  await prisma.product.deleteMany({
+    where: { slug: { in: removedProductSlugs } },
+  });
+  await prisma.brand.deleteMany({
+    where: { slug: { in: ["hapusa", "greater-than"] } },
+  });
 
   // ── Brands ────────────────────────────────────────────────────────────────
   console.log("  → Brands");

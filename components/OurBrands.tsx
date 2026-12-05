@@ -19,26 +19,16 @@ interface BrandData {
 const BRANDS: BrandData[] = [
   {
     number: "01",
-    logo: "/home/hapusalogo.png",
-    name: "Hapusa",
-    category: "Craft Gin",
-    origin: "India",
-    expressions: 1,
-    link: "/products?brand=hapusa",
-    tint: "rgba(27, 67, 50, 0.05)",
-  },
-  {
-    number: "02",
     logo: "/home/Luxardologo.png",
     name: "Luxardo",
     category: "Italian Liqueur",
     origin: "Italy",
-    expressions: 13,
+    expressions: 16,
     link: "/products?brand=luxardo",
     tint: "rgba(123, 3, 35, 0.05)",
   },
   {
-    number: "03",
+    number: "02",
     logo: "/home/sulalogo.png",
     name: "Sula",
     category: "Indian Wine",
@@ -48,7 +38,7 @@ const BRANDS: BrandData[] = [
     tint: "rgba(146, 64, 14, 0.05)",
   },
   {
-    number: "04",
+    number: "03",
     logo: "/home/whistler.png",
     name: "The Whistler",
     category: "Irish Whiskey",
@@ -58,17 +48,7 @@ const BRANDS: BrandData[] = [
     tint: "rgba(30, 58, 95, 0.05)",
   },
   {
-    number: "05",
-    logo: "/home/greaterthanlogo.png",
-    name: "Greater Than",
-    category: "London Dry Gin",
-    origin: "India",
-    expressions: 1,
-    link: "/products?brand=greater-than",
-    tint: "rgba(120, 53, 15, 0.05)",
-  },
-  {
-    number: "06",
+    number: "04",
     logo: "/home/Merrys_Logo.png",
     name: "Merry's",
     category: "Irish Cream Liqueur",
@@ -78,7 +58,7 @@ const BRANDS: BrandData[] = [
     tint: "rgba(120, 53, 15, 0.05)",
   },
   {
-    number: "07",
+    number: "05",
     logo: "/home/Bongalogo.png",
     name: "Bonga Bonga",
     category: "Mystery Liqueur",
@@ -88,7 +68,7 @@ const BRANDS: BrandData[] = [
     tint: "rgba(120, 53, 15, 0.05)",
   },
   {
-    number: "08",
+    number: "06",
     logo: "/home/brocode.png",
     name: "Bro Code",
     category: "Carbonated Alcoholic Beverage",
@@ -98,7 +78,7 @@ const BRANDS: BrandData[] = [
     tint: "rgba(202, 138, 4, 0.05)",
   },
   {
-    number: "09",
+    number: "07",
     logo: "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1785051069/VOGA_logo_q7rwzy.png",
     name: "VOGA Italia",
     category: "Italian Wine",
@@ -108,7 +88,7 @@ const BRANDS: BrandData[] = [
     tint: "rgba(28, 24, 20, 0.05)",
   },
   {
-    number: "10",
+    number: "08",
     logo: "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1785051070/GALANTI_logo_lkkqr1.png",
     name: "Galanti",
     category: "Italian Sparkling Wine",
@@ -118,7 +98,7 @@ const BRANDS: BrandData[] = [
     tint: "rgba(202, 138, 4, 0.05)",
   },
   {
-    number: "11",
+    number: "09",
     logo: "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1785051068/CA_DEL_LAGO_logo_bxb96i.png",
     name: "Ca' del Lago",
     category: "Italian Wine",
@@ -491,9 +471,13 @@ export default function OurBrands() {
                   className="font-mono text-[8px] text-right"
                   style={{ color: "#6B6259" }}
                 >
-                  {brand.expressions}{" "}
-                  {brand.expressions === 1 ? "expression" : "expressions"}
-                  <br />
+                  {brand.expressions > 0 && (
+                    <>
+                      {brand.expressions}{" "}
+                      {brand.expressions === 1 ? "expression" : "expressions"}
+                      <br />
+                    </>
+                  )}
                   <span
                     className="uppercase tracking-[0.1em]"
                     style={{ color: "#8B1A1A" }}

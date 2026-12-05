@@ -4,7 +4,6 @@ import AnimatedBrandSection from "@/components/ui/AnimatedBrandSection";
 import ProductsHero from "./components/ProductsHero";
 
 const BRAND_META: Record<string, string> = {
-  "nao-spirits": "India",
   luxardo: "Padova, Italy · Est. 1821",
   sula: "Nashik, India · Est. 1999",
   "robert-merry": "Ireland",
@@ -14,7 +13,6 @@ const BRAND_META: Record<string, string> = {
   "ca-del-lago": "Veneto & Tuscany, Italy",
 };
 
-const NAO_SPIRITS_SLUGS = ["hapusa", "greater-than"];
 const ROBERT_MERRY_SLUGS = ["the-whistler", "merrys"];
 const INDO_SPIRITS_SLUGS = ["bro-code", "bonga-bonga"];
 const STANDALONE_SLUGS = ["luxardo", "sula"];
@@ -56,12 +54,6 @@ export default async function ProductsPage() {
 
   const brandMap = new Map(brands.map((b) => [b.slug, b as BrandWithProducts]));
 
-  const naoSection = makeMergedSection(
-    NAO_SPIRITS_SLUGS,
-    brandMap,
-    "nao-spirits",
-    "NAO Spirits",
-  );
   const robertMerrySection = makeMergedSection(
     ROBERT_MERRY_SLUGS,
     brandMap,
@@ -80,7 +72,6 @@ export default async function ProductsPage() {
   );
 
   const allGroupSlugs = new Set([
-    ...NAO_SPIRITS_SLUGS,
     ...ROBERT_MERRY_SLUGS,
     ...INDO_SPIRITS_SLUGS,
     ...STANDALONE_SLUGS,
@@ -90,7 +81,6 @@ export default async function ProductsPage() {
 
   const orderedSections: { brand: BrandWithProducts; index: number }[] = [];
   let idx = 0;
-  if (naoSection) orderedSections.push({ brand: naoSection, index: idx++ });
   if (robertMerrySection)
     orderedSections.push({ brand: robertMerrySection, index: idx++ });
   if (indoSpiritsSection)

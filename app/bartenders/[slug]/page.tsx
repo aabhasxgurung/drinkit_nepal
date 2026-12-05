@@ -34,7 +34,7 @@ const BARTENDERS = [
         venue: "Alchemy Bar, Thamel",
       },
       {
-        name: "Private Tasting: Hapusa Launch",
+        name: "Private Tasting: Brand Launch",
         type: "Brand Event",
         venue: "Dwarika's Hotel",
       },

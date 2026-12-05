@@ -16,26 +16,6 @@ export interface Bottle {
 }
 export const FeaturedProduct = [
   {
-    id: 1,
-    name: "Hapusa Himalayan Dry Gin",
-    img: "/sula/featuredHapusa.jpg",
-    slug: "hapusa-himalayan-dry-gin",
-    category: "gin",
-    description:
-      "Hapusa is a premium Himalayan dry gin, distilled with foraged botanicals from the region, creating a bold and aromatic spirit. Juniper, known as Hapusa in Sanskrit, is what gives their gin its name as well as its wild smell and scent.  This scarce juniper berry, which grows close to the Himalayan snow line, offers a lovely framework around which the other botanicals are thoughtfully placed. To create a true voyage in a glass, these botanicals are imported from all around the nation, combining its many flavours, cuisines, and civilisations.  Your taste sensations go through the monsoon forests of Tamil Nadu, the banks of the Hooghly River, the pine forests of the Himalayas, and the verdant spice plantations of Goa.",
-
-    background: "/backgrounds/Hapusa-Gin-lifestyle.jpeg",
-  },
-  {
-    id: 2,
-    name: "Greater Than London Dry Gin",
-    img: "/sula/greaterThanFeatured.jpg",
-    slug: "greater-than-london-dry-gin",
-    category: "gin",
-    description:
-      "Greater Than is India’s first craft gin, featuring juniper-forward flavors with hints of citrus and spice, perfect for refreshing cocktails.",
-  },
-  {
     id: 21,
     name: "The Whistler Irish Whiskey",
     img: "/home/whsitler.jpg",
@@ -73,44 +53,6 @@ export const FeaturedProduct = [
 ];
 
 export const Bottles = [
-  {
-    id: 1,
-    name: "Hapusa Himalayan Dry Gin",
-    img: "/home/hapusa.png",
-    slug: "hapusa-himalayan-dry-gin",
-    description:
-      "Hapusa is a premium Himalayan dry gin, distilled with foraged botanicals from the region, creating a bold and aromatic spirit. Juniper, known as Hapusa in Sanskrit, is what gives their gin its name as well as its wild smell and scent.  This scarce juniper berry, which grows close to the Himalayan snow line, offers a lovely framework around which the other botanicals are thoughtfully placed. To create a true voyage in a glass, these botanicals are imported from all around the nation, combining its many flavours, cuisines, and civilisations.  Your taste sensations go through the monsoon forests of Tamil Nadu, the banks of the Hooghly River, the pine forests of the Himalayas, and the verdant spice plantations of Goa.",
-
-    background: "/backgrounds/Hapusa-Gin-lifestyle.jpeg",
-    category: "gin",
-    country: "India",
-    flavors:
-      "Hapusa is a sipping Gin best appreciated straight from the freezer. Expect pine forests and wildflowers on the nose with a bold earthiness on the palate and a long, delicately spiced, finish",
-    pairings: [],
-    highlights: [
-      "made with Juniper form the Himalayas",
-      "Along with Coriander Seeds, Tumeric, Ginger, Gondhoraj, Mango",
-      "And Almonds",
-    ],
-    volume: "750ml",
-    alcoholPercentage: "70CL 43% ABV",
-  },
-  {
-    id: 2,
-    name: "Greater Than London Dry Gin",
-    img: "/home/greaterthan.png",
-    slug: "greater-than-london-dry-gin",
-    description:
-      "GIN, BUT GREATER! The first-ever London Dry Gin made in India. Copper pot distilled with botanicals sourced from India and around the world. This gin has clean juniper and fresh lemon peel on the nose and a zing of ginger on the finish. Distilled in Goa with nine unique botanicals: Juniper berries, Coriander seeds, Almond, Angelica root, Fennel, Lemongrass, Orange peel, Chamomile & Ginger.",
-    category: "gin",
-    country: "India",
-    flavors:
-      "Clean Juniper with Fresh Lemon Peel on the nose and a zing of ginger on the finish",
-    pairings: [],
-    highlights: ["India's first London Dry Gin"],
-    volume: "750ml",
-    alcoholPercentage: "70cl 40% abv",
-  },
   {
     id: 21,
     name: "The Whistler Irish Whiskey",

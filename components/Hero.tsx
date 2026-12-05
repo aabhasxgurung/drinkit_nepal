@@ -1,23 +1,15 @@
-import Image from "next/image";
 import Link from "next/link";
+import HeroSlides from "./HeroSlides";
 
 interface HeroProps {
-  bgImage: string;
+  images: string[];
 }
 
-export default function Hero({ bgImage }: HeroProps) {
+export default function Hero({ images }: HeroProps) {
   return (
     <section className="relative w-full h-screen overflow-hidden hero-grain">
-      {/* Background image */}
-      <div className="absolute inset-0">
-        <Image
-          src={bgImage}
-          fill
-          alt="Premium spirits background"
-          className="object-cover"
-          priority
-        />
-      </div>
+      {/* Background images — auto-sliding every 5s */}
+      <HeroSlides images={images} intervalMs={5000} />
 
       {/* Dark gradient overlay — heavier on the left where content sits */}
       <div

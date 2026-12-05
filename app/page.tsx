@@ -25,7 +25,13 @@ export default async function Home() {
 
   return (
     <div>
-      <Hero bgImage="/home/carousel1.jpg" />
+      <Hero
+        images={[
+          "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1796464781/maraschino-big_kwfuyi.jpg",
+          "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1796465572/sula_website_1_dzxsrv.png",
+          "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1796465577/whistler_website_wj3bkv.png",
+        ]}
+      />
       <OurBrands />
       <AboutTeaser />
       {/* <About stats={stats} /> */}

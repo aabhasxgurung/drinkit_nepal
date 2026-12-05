@@ -7,31 +7,31 @@ import Link from "next/link";
 /* ── Photos ──────────────────────────────────────────────────────── */
 const PHOTOS = [
   {
-    src: "/home/carousel1.jpg",
+    src: "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1796464797/biancoabout_dqrlxi.png",
     left: "14%",
     top: "12%",
     w: 305,
     h: 275,
     rotate: "1.5deg",
-    alt: "Brand launch",
+    alt: "Luxardo Bitter Bianco served long over ice",
   },
   {
-    src: "/home/carousel2.jpg",
+    src: "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1796465084/Merrys-20_zeh9pm.jpg",
     left: "50%",
     top: "4%",
     w: 185,
     h: 248,
     rotate: "-7deg",
-    alt: "Gin affair",
+    alt: "Merry's Irish Cream gift-wrapped for the holidays",
   },
   {
-    src: "/home/carousel3.jpg",
+    src: "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1796464777/vogaabout_hwdqoh.jpg",
     left: "28%",
     top: "52%",
     w: 210,
     h: 278,
     rotate: "1deg",
-    alt: "Wine night",
+    alt: "VOGA Italia wine served at sunset",
   },
 ];
 
@@ -139,12 +139,11 @@ export default function AboutTeaser() {
                   "opacity 0.9s cubic-bezier(0.16,1,0.3,1), transform 0.9s cubic-bezier(0.16,1,0.3,1)",
               }}
             >
-              {/* TODO: replace with real event / lifestyle photos */}
               <Image
                 src={photo.src}
                 fill
                 alt={photo.alt}
-                sizes="220px"
+                sizes="320px"
                 className="object-cover"
               />
             </div>
@@ -183,7 +182,6 @@ export default function AboutTeaser() {
               className="shrink-0 relative overflow-hidden rounded-xl"
               style={{ width: 155, height: 208, border: "0.5px solid #DDD8D0" }}
             >
-              {/* TODO: replace with real event / lifestyle photos */}
               <Image
                 src={photo.src}
                 fill
