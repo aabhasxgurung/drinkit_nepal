@@ -112,6 +112,8 @@ const C = {
   delSanto: "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1796463586/Del-Santo-24LUX3752-B_t1lgna.webp",
 
   // Featured / hero images
+  featLuxardoGin:
+    "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1796466366/Screenshot_2026-12-05_at_4.10.04_PM_sp8mt4.png",
   featWhistler:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1775727766/featured_whistler_rmxvbs.jpg",
   featMaraschino:
@@ -961,6 +963,7 @@ const products = [
     description:
       "A premium Italian London Dry Gin from the house that has been distilling in the Veneto since 1821. Classic juniper-led structure with bright citrus and a clean, dry finish, made for the Martini and the Negroni alike.",
     image: C.luxardoGin,
+    featuredImage: C.featLuxardoGin,
     volume: "750ml",
     alcoholPercentage: "39.9% ABV",
     country: "Italy",
@@ -1520,7 +1523,8 @@ const cocktails: Array<{
     ingredients: [
       {
         amount: "45ml",
-        name: "London Dry Gin",
+        name: "Luxardo London Dry Gin",
+        productSlug: "luxardo-london-dry-gin",
         order: 0,
       },
       {
@@ -1546,7 +1550,8 @@ const cocktails: Array<{
     ingredients: [
       {
         amount: "45ml",
-        name: "London Dry Gin",
+        name: "Luxardo London Dry Gin",
+        productSlug: "luxardo-london-dry-gin",
         order: 0,
       },
       { amount: "20ml", name: "Fresh lemon juice", order: 1 },
@@ -1575,7 +1580,8 @@ const cocktails: Array<{
     ingredients: [
       {
         amount: "45ml",
-        name: "London Dry Gin",
+        name: "Luxardo London Dry Gin",
+        productSlug: "luxardo-london-dry-gin",
         order: 0,
       },
       {
@@ -1601,7 +1607,8 @@ const cocktails: Array<{
     ingredients: [
       {
         amount: "45ml",
-        name: "London Dry Gin",
+        name: "Luxardo London Dry Gin",
+        productSlug: "luxardo-london-dry-gin",
         order: 0,
       },
       {
@@ -1656,7 +1663,8 @@ const cocktails: Array<{
     ingredients: [
       {
         amount: "60ml",
-        name: "London Dry Gin",
+        name: "Luxardo London Dry Gin",
+        productSlug: "luxardo-london-dry-gin",
         order: 0,
       },
       {
@@ -1706,7 +1714,8 @@ const cocktails: Array<{
     ingredients: [
       {
         amount: "40ml",
-        name: "London Dry Gin",
+        name: "Luxardo London Dry Gin",
+        productSlug: "luxardo-london-dry-gin",
         order: 0,
       },
       {
@@ -1876,7 +1885,8 @@ const cocktails: Array<{
     ingredients: [
       {
         amount: "45ml",
-        name: "London Dry Gin",
+        name: "Luxardo London Dry Gin",
+        productSlug: "luxardo-london-dry-gin",
         order: 0,
       },
       {
@@ -2107,7 +2117,8 @@ const amritCocktails: AmritCocktailInput[] = [
     ingredients: [
       {
         amount: "60ml",
-        name: "Lavender Infused London Dry Gin",
+        name: "Lavender Infused Luxardo London Dry Gin",
+        productSlug: "luxardo-london-dry-gin",
         order: 0,
       },
       { amount: "20ml", name: "Orange Oleo Saccharum", order: 1 },

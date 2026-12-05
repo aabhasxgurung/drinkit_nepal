@@ -57,7 +57,7 @@ export const cocktailsData: CocktailDataProps[] = [
     description:
       "A pre-prohibition classic with a lovely pale sky-blue hue, offering floral and citrus notes from the gin, maraschino, and lemon.",
     ingredients: [
-      "45ml.- 1.5 oz London Dry Gin",
+      "45ml.- 1.5 oz Luxardo London Dry Gin",
       "30ml.- 1 oz. Luxardo Maraschino Originale Liqueur",
       "15ml.- ½oz Fresh lemon juice",
     ],
@@ -74,7 +74,7 @@ export const cocktailsData: CocktailDataProps[] = [
     description:
       "A lively fizz showcasing the rich, blood-red cherry flavors of Sangue Morlacco, brightened with lemon and cherry juice.",
     ingredients: [
-      "45 ml. – 1 ½ oz. London Dry Gin",
+      "45 ml. – 1 ½ oz. Luxardo London Dry Gin",
       "20 ml. – ⅔ oz. Fresh lemon juice",
       "20 ml. – ⅔ oz. Luxardo Original Maraschino Cherry Juice",
       "15 ml. – ½ oz. Luxardo Cherry Liqueur “Sangue Morlacco”",
@@ -178,7 +178,7 @@ export const cocktailsData: CocktailDataProps[] = [
       "The iconic Italian aperitif. Equal parts gin, vermouth, and bitters create a perfectly balanced, bittersweet masterpiece.",
     ingredients: [
       "40 ml. – 1 ⅓ oz. Luxardo Bitter",
-      "40 ml. – 1 ⅓ oz. London Dry Gin",
+      "40 ml. – 1 ⅓ oz. Luxardo London Dry Gin",
       "40 ml. – 1 ⅓ oz. Sweet Vermouth",
       "2 dash – 2 gocce Angostura Bitters",
     ],
