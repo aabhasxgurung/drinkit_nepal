@@ -246,7 +246,7 @@ export default function DistributionPage() {
         </div>
 
         {/* Map + region list */}
-        <div className="mt-20 md:mt-28 bg-[#1C1814] px-5 py-10 md:px-12 md:py-14">
+        <div className="mt-20 md:mt-28 border-t border-[#E8E3DC] pt-10 md:pt-14">
           <div className="flex flex-wrap items-baseline justify-between gap-4 mb-8 md:mb-10">
             <p className="font-mono text-[8px] uppercase tracking-[0.28em] text-[#9A8F84]">
               Routes from Kathmandu
@@ -259,13 +259,13 @@ export default function DistributionPage() {
 
           <CoverageMap />
 
-          <div className="mt-10 md:mt-12 grid grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-8 border-t border-[#FAF8F5]/10 pt-8">
+          <div className="mt-10 md:mt-12 grid grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-8 border-t border-[#E8E3DC] pt-8">
             {REGIONS.map((r) => (
               <div key={r.group}>
                 <p className="font-mono text-[8px] uppercase tracking-[0.24em] text-[#9A8F84] mb-3">
                   {r.group}
                 </p>
-                <p className="font-playfair italic text-[#FAF8F5] text-[16px] leading-[1.7]">
+                <p className="font-playfair italic text-[#1C1814] text-[16px] leading-[1.7]">
                   {r.places.join(" · ")}
                 </p>
               </div>

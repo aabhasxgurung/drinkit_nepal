@@ -46,7 +46,7 @@ function arcPath(x: number, y: number, bend: number) {
   return `M ${HUB.x} ${HUB.y} Q ${cx} ${cy} ${x} ${y}`;
 }
 
-const ACCENT = "#B8324F";
+const ACCENT = "#7B0323";
 
 export default function CoverageMap() {
   return (
@@ -58,18 +58,18 @@ export default function CoverageMap() {
     >
       <defs>
         <pattern id="nepal-dots" width="9" height="9" patternUnits="userSpaceOnUse">
-          <circle cx="1.5" cy="1.5" r="1.1" fill="#FAF8F5" fillOpacity="0.16" />
+          <circle cx="1.5" cy="1.5" r="1.1" fill="#1C1814" fillOpacity="0.14" />
         </pattern>
       </defs>
 
       {/* Country */}
-      <path d={NEPAL_PATH} fill="#FAF8F5" fillOpacity="0.035" />
+      <path d={NEPAL_PATH} fill="#1C1814" fillOpacity="0.03" />
       <path d={NEPAL_PATH} fill="url(#nepal-dots)" />
       <path
         d={NEPAL_PATH}
         fill="none"
-        stroke="#FAF8F5"
-        strokeOpacity="0.28"
+        stroke="#1C1814"
+        strokeOpacity="0.3"
         strokeWidth="1.2"
         strokeLinejoin="round"
       />
@@ -99,15 +99,15 @@ export default function CoverageMap() {
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.4, delay: 1.1 + i * 0.08 }}
         >
-          <circle cx={d.x} cy={d.y} r="9" fill="#69B578" fillOpacity="0.18" />
+          <circle cx={d.x} cy={d.y} r="9" fill="#69B578" fillOpacity="0.22" />
           <circle cx={d.x} cy={d.y} r="4" fill="#69B578" />
           <text
             x={d.x + d.label.dx}
             y={d.y + d.label.dy}
             textAnchor={d.label.anchor}
             className="hidden sm:inline font-mono uppercase"
-            fill="#FAF8F5"
-            fillOpacity="0.8"
+            fill="#1C1814"
+            fillOpacity="0.75"
             fontSize="13"
             letterSpacing="1.5"
           >
@@ -140,7 +140,7 @@ export default function CoverageMap() {
           y={HUB.y - 22}
           textAnchor="middle"
           className="hidden sm:inline font-mono uppercase"
-          fill="#FAF8F5"
+          fill="#1C1814"
           fontSize="14"
           fontWeight="600"
           letterSpacing="2"
