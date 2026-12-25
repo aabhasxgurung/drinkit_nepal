@@ -33,7 +33,7 @@ const BRANDS: BrandData[] = [
     name: "Sula",
     category: "Indian Wine",
     origin: "India",
-    expressions: 9,
+    expressions: 11,
     link: "/products?brand=sula",
     tint: "rgba(146, 64, 14, 0.05)",
   },

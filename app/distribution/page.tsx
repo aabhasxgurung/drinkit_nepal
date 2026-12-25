@@ -74,6 +74,14 @@ const REGIONS = [
   { area: "Pokhara", status: "Active" },
   { area: "Butwal", status: "Active" },
   { area: "Bhairahawa", status: "Active" },
+  { area: "Dharan", status: "Active" },
+  { area: "Itahari", status: "Active" },
+  { area: "Biratnagar", status: "Active" },
+  { area: "Janakpur", status: "Active" },
+  { area: "Hetauda", status: "Active" },
+  { area: "Birgunj", status: "Active" },
+  { area: "Banepa", status: "Active" },
+  { area: "Birtamod", status: "Active" },
 ];
 
 const STATS = [
@@ -214,7 +222,8 @@ export default function DistributionPage() {
             </h2>
             <p className="font-mono text-[12px] text-[#9A8F84] leading-[2.1] mb-12 max-w-[400px]">
               We currently operate across the Kathmandu Valley, Pokhara, Butwal,
-              and Bhairahawa, with plans to expand further. Our logistics ensure
+              Bhairahawa, and the eastern and central Terai, with plans to
+              expand further. Our logistics ensure
               every bottle arrives in perfect condition.
             </p>
 

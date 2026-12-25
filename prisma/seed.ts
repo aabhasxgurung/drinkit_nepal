@@ -16,17 +16,20 @@ const C = {
   carousel1:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/carousel3_draf1u.jpg",
   carousel2:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/Maraschino-Cherries_kbcgys.jpg",
+    "/sula/Maraschino-Cherries.jpg",
   carousel3:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/carousel3_draf1u.jpg",
   carousel4:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/Maraschino-Cherries_kbcgys.jpg",
+    "/sula/Maraschino-Cherries.jpg",
 
   // Product bottles
   whistlerBottle:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/whistlerbottle_tmoco5.png",
   cheninBlanc:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/cheninBlanc_zlx7mv.png",
+  // Not in the 2026 catalogue: local cutouts supplied by the client.
+  sulaMerlot: "/sula/sulaMerlot.png",
+  sulaMuscatBlanc: "/sula/sulaMuscatBlanc.png",
   lateHarvest:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/lateharvest_ey1vzi.png",
   shirazCabernet:
@@ -41,7 +44,7 @@ const C = {
   zinfRed:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/Zinfadel_a07apw.png",
   maraschCherries:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/Maraschino-Cherries-2_swekvf.jpg",
+    "/sula/Maraschino-Cherries.jpg",
   maraschOriginale:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardo_maraschino_originale_tklhqm.png",
   sambuca:
@@ -91,7 +94,7 @@ const C = {
   galantiLogo:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1785051070/GALANTI_logo_lkkqr1.png",
   galantiCuveePrivata:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1785051071/GALANTI_Cuve%CC%81e_Spumante_Privata_fhyc6b.png",
+    "/sula/galantiSpumante.png",
 
   // Ca' del Lago
   caDelLagoLogo:
@@ -146,16 +149,17 @@ const C = {
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardo_maraschino_originale_tklhqm.png",
   morlaccoFizz:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardo-cherry_hlnyxc.webp",
-  cherryNegroni:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardo-cherry_hlnyxc.webp",
+  cherryNegroni: "/cocktails/cherrynegroni.jpg",
   luxiStyle:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardo-cherry_hlnyxc.webp",
   whiteLady:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/featuredLux_rbv8jd.png",
   margarita:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardotriple_eaimmo.jpg",
-  boulevardier:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/negroni_mh5xj1.jpg",
+  boulevardier: "/cocktails/boulevardier.jpg",
+  lastWord: "/cocktails/lastword.jpg",
+  biancoNegroni: "/cocktails/bianconegroni.jpg",
+  biancoSpritz: "/cocktails/biancospritz.jpg",
   sorrentino:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardo_aperitivo_rhr7wx.png",
   aperitivoSpritz:
@@ -297,6 +301,56 @@ const products = [
   },
 
   // ── Sula wines ─────────────────────────────────────────────────────────────
+  {
+    slug: "sula-merlot",
+    name: "Sula Merlot",
+    brandSlug: "sula",
+    category: "wine",
+    description:
+      "A soft, approachable red from Sula's estate vineyards in Nashik. Ripe plum and red berry fruit with gentle tannins and a smooth, rounded finish, an easy-drinking Merlot made for everyday meals.",
+    image: C.sulaMerlot,
+    volume: "750ml",
+    country: "India",
+    region: "Nashik Valley, Maharashtra, India",
+    flavors: "Ripe Plum, Red Cherry, Blackberry, Mild Spice, Vanilla",
+    tastingNotes:
+      "Deep ruby red. Aromas of ripe plum and red berries with a hint of spice. Medium-bodied and fruit-forward on the palate, with soft, supple tannins and a smooth, gently spiced finish.",
+    servingSuggestion:
+      "Serve slightly below room temperature at 16–18°C. Pairs well with grilled meats, mutton curry, pasta in tomato sauce, and mild cheeses.",
+    awards: [],
+    grapeVarietal: "100% Merlot",
+    pairings: ["Grilled meats", "Mutton curry", "Tomato-based pasta", "Mild cheeses"],
+    highlights: [
+      "Soft, fruit-forward red with gentle tannins",
+      "Estate bottled in Nashik",
+      "Versatile with Nepali and Indian cuisine",
+    ],
+  },
+  {
+    slug: "sula-muscat-blanc",
+    name: "Sula Muscat Blanc",
+    brandSlug: "sula",
+    category: "wine",
+    description:
+      "A fragrant, aromatic white from Sula's Nashik vineyards. Muscat's signature floral perfume of rose petal and orange blossom leads into juicy grape and stone fruit, fresh, lightly off-dry, and easy to love.",
+    image: C.sulaMuscatBlanc,
+    volume: "750ml",
+    country: "India",
+    region: "Nashik Valley, Maharashtra, India",
+    flavors: "Rose Petal, Orange Blossom, Fresh Grape, Peach, Lychee",
+    tastingNotes:
+      "Pale straw. Intensely aromatic nose of rose petal, orange blossom, and fresh grapes. Light-bodied with juicy peach and lychee, a touch of sweetness balanced by crisp acidity, and a clean floral finish.",
+    servingSuggestion:
+      "Serve well chilled at 8–10°C. Lovely as an aperitif and with spicy Asian dishes, fruit salads, and light desserts.",
+    awards: [],
+    grapeVarietal: "100% Muscat Blanc",
+    pairings: ["Spicy Asian dishes", "Thai curries", "Fruit salads", "Light desserts"],
+    highlights: [
+      "Aromatic, floral Muscat style",
+      "Lightly off-dry and refreshing",
+      "Estate bottled in Nashik",
+    ],
+  },
   {
     slug: "sula-chenin-blanc",
     name: "Sula Chenin Blanc",
@@ -1767,6 +1821,93 @@ const cocktails: Array<{
         order: 1,
       },
       { amount: "30ml", name: "Sweet vermouth", order: 2 },
+    ],
+  },
+  {
+    slug: "bianco-negroni",
+    title: "Bianco Negroni",
+    description:
+      "The Negroni gone clear. Luxardo Bitter Bianco brings the same bittersweet backbone without the red, paired with gin and dry vermouth for a crisp, elegant aperitivo.",
+    imageUrl: C.biancoNegroni,
+    difficulty: CocktailDifficulty.Easy,
+    category: "Modern",
+    base: "Luxardo Bitter Bianco",
+    method: "Stir",
+    garnish: "Lemon or grapefruit peel",
+    ingredients: [
+      {
+        amount: "30ml",
+        name: "Luxardo London Dry Gin",
+        productSlug: "luxardo-london-dry-gin",
+        order: 0,
+      },
+      {
+        amount: "30ml",
+        name: "Luxardo Bitter Bianco",
+        productSlug: "luxardo-bitter-bianco",
+        order: 1,
+      },
+      { amount: "30ml", name: "Dry vermouth", order: 2 },
+    ],
+  },
+  {
+    slug: "bianco-spritz",
+    title: "Bianco Spritz",
+    description:
+      "A bright, sunny spritz built on Luxardo Bitter Bianco, lengthened with sparkling wine and soda. Bittersweet citrus and fine bubbles, made for long afternoons.",
+    imageUrl: C.biancoSpritz,
+    difficulty: CocktailDifficulty.Easy,
+    category: "Modern",
+    base: "Luxardo Bitter Bianco",
+    method: "Build over ice",
+    garnish: "Orange slice",
+    ingredients: [
+      {
+        amount: "45ml",
+        name: "Luxardo Bitter Bianco",
+        productSlug: "luxardo-bitter-bianco",
+        order: 0,
+      },
+      {
+        amount: "90ml",
+        name: "Galanti Sparkling Private Cuvée",
+        productSlug: "galanti-cuvee-privata-spumante",
+        order: 1,
+      },
+      { amount: "30ml", name: "Soda water", order: 2 },
+    ],
+  },
+  {
+    slug: "last-word",
+    title: "Last Word",
+    description:
+      "A Prohibition-era classic of equal parts, with Luxardo Del Santo standing in for the usual herbal liqueur. Gin, herbs, maraschino, and lime in sharp, perfect balance.",
+    imageUrl: C.lastWord,
+    difficulty: CocktailDifficulty.Medium,
+    category: "Classic",
+    base: "Luxardo Del Santo",
+    method: "Shake and strain",
+    garnish: "Luxardo Maraschino cherry",
+    ingredients: [
+      {
+        amount: "22.5ml",
+        name: "Luxardo London Dry Gin",
+        productSlug: "luxardo-london-dry-gin",
+        order: 0,
+      },
+      {
+        amount: "22.5ml",
+        name: "Luxardo Del Santo",
+        productSlug: "luxardo-del-santo",
+        order: 1,
+      },
+      {
+        amount: "22.5ml",
+        name: "Luxardo Maraschino Originale",
+        productSlug: "luxardo-maraschino-originale",
+        order: 2,
+      },
+      { amount: "22.5ml", name: "Fresh lime juice", order: 3 },
     ],
   },
   {
