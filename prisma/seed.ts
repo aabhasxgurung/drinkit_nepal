@@ -156,7 +156,7 @@ const C = {
   luxiStyle:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardo-cherry_hlnyxc.webp",
   whiteLady:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/featuredLux_rbv8jd.png",
+    "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1798204993/0835d9dc5df19cb1d4032e71400a125c_tmu4kr.jpg",
   margarita:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardotriple_eaimmo.jpg",
   boulevardier:
@@ -170,7 +170,7 @@ const C = {
   sorrentino:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardo_aperitivo_rhr7wx.png",
   aperitivoSpritz:
-    "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardo_aperitivo_rhr7wx.png",
+    "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1798204873/206a40_f6427ee88ca644a3859e9604072cf6f0_mv2_jqd0rg.jpg",
   ilSanto:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/featuredLux_rbv8jd.png",
   angiolettoLime:
