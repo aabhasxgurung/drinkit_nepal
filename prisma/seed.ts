@@ -27,9 +27,11 @@ const C = {
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/whistlerbottle_tmoco5.png",
   cheninBlanc:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/cheninBlanc_zlx7mv.png",
-  // Not in the 2026 catalogue: local cutouts supplied by the client.
-  sulaMerlot: "/sula/sulaMerlot.png",
-  sulaMuscatBlanc: "/sula/sulaMuscatBlanc.png",
+  // Not in the 2026 catalogue.
+  sulaMerlot:
+    "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1798201063/Sula_Merlot_ujfrry.png",
+  sulaMuscatBlanc:
+    "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1798201064/Sula_Muscat_Blanc_dt8a9k.png",
   lateHarvest:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/lateharvest_ey1vzi.png",
   shirazCabernet:
@@ -149,17 +151,22 @@ const C = {
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardo_maraschino_originale_tklhqm.png",
   morlaccoFizz:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardo-cherry_hlnyxc.webp",
-  cherryNegroni: "/cocktails/cherrynegroni.jpg",
+  cherryNegroni:
+    "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1798201041/images-9_kqn1kd.jpg",
   luxiStyle:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardo-cherry_hlnyxc.webp",
   whiteLady:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/featuredLux_rbv8jd.png",
   margarita:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardotriple_eaimmo.jpg",
-  boulevardier: "/cocktails/boulevardier.jpg",
-  lastWord: "/cocktails/lastword.jpg",
-  biancoNegroni: "/cocktails/bianconegroni.jpg",
-  biancoSpritz: "/cocktails/biancospritz.jpg",
+  boulevardier:
+    "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1798201062/Lux200-Boulevadier-WEBSITE_xiskw7.jpg",
+  lastWord:
+    "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1798201051/Last_Word-Del_Santo-Website_m22b2w.jpg",
+  biancoNegroni:
+    "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1798201052/Lux200-Bianco_Negroni-WEBSITE_ytpgmr.jpg",
+  biancoSpritz:
+    "https://res.cloudinary.com/dvhoi2xg1/image/upload/v1798201052/Lux200-Bianco_Spritz-WEBSITE_ogm8q3.jpg",
   sorrentino:
     "https://res.cloudinary.com/dvhoi2xg1/image/upload/luxardo_aperitivo_rhr7wx.png",
   aperitivoSpritz:
