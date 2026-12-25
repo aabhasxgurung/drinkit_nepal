@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
+import CoverageMap from "./CoverageMap";
 
 // ─── Animation variants ───────────────────────────────────────────────────────
 
@@ -68,25 +69,20 @@ const BENEFITS = [
 ];
 
 const REGIONS = [
-  { area: "Kathmandu", status: "Active" },
-  { area: "Lalitpur", status: "Active" },
-  { area: "Bhaktapur", status: "Active" },
-  { area: "Pokhara", status: "Active" },
-  { area: "Butwal", status: "Active" },
-  { area: "Bhairahawa", status: "Active" },
-  { area: "Dharan", status: "Active" },
-  { area: "Itahari", status: "Active" },
-  { area: "Biratnagar", status: "Active" },
-  { area: "Janakpur", status: "Active" },
-  { area: "Hetauda", status: "Active" },
-  { area: "Birgunj", status: "Active" },
-  { area: "Banepa", status: "Active" },
-  { area: "Birtamod", status: "Active" },
+  {
+    group: "Kathmandu Valley",
+    places: ["Kathmandu", "Lalitpur", "Bhaktapur", "Banepa"],
+  },
+  { group: "West", places: ["Pokhara", "Butwal", "Bhairahawa"] },
+  { group: "Central", places: ["Hetauda", "Birgunj", "Janakpur"] },
+  { group: "East", places: ["Biratnagar", "Itahari", "Dharan", "Birtamod"] },
 ];
 
+const LOCATION_COUNT = REGIONS.reduce((n, r) => n + r.places.length, 0);
+
 const STATS = [
-  { n: "5+", label: "Premium Brands" },
-  { n: "30+", label: "Active Partners" },
+  { n: "8+", label: "Premium Brands" },
+  { n: "100+", label: "Active Partners" },
   { n: "4", label: "Years Operating" },
   { n: "100%", label: "Import Certified" },
 ];
@@ -207,7 +203,7 @@ export default function DistributionPage() {
       {/* ── Coverage ────────────────────────────────────────────── */}
       <section className="px-6 md:px-12 lg:px-16 py-24 md:py-36 border-b border-[#E8E3DC]">
         <div className="grid md:grid-cols-2 gap-16 md:gap-24 items-start">
-          {/* Left — text + regions */}
+          {/* Left — text */}
           <div>
             <p className="font-mono text-[8px] uppercase tracking-[0.28em] text-[#9A8F84] mb-10">
               Coverage
@@ -220,33 +216,12 @@ export default function DistributionPage() {
               <br />
               <span style={{ color: "#7B0323" }}>serving.</span>
             </h2>
-            <p className="font-mono text-[12px] text-[#9A8F84] leading-[2.1] mb-12 max-w-[400px]">
+            <p className="font-mono text-[12px] text-[#9A8F84] leading-[2.1] max-w-[400px]">
               We currently operate across the Kathmandu Valley, Pokhara, Butwal,
               Bhairahawa, and the eastern and central Terai, with plans to
-              expand further. Our logistics ensure
-              every bottle arrives in perfect condition.
+              expand further. Our logistics ensure every bottle arrives in
+              perfect condition.
             </p>
-
-            <div className="grid grid-cols-2 gap-0">
-              {REGIONS.map((r) => (
-                <div
-                  key={r.area}
-                  className="border-t border-[#E8E3DC] pt-5 pb-5 pr-8"
-                >
-                  <p className="font-playfair italic text-[#1C1814] text-[17px] mb-1">
-                    {r.area}
-                  </p>
-                  <p
-                    className="font-mono text-[9px] uppercase tracking-[0.18em]"
-                    style={{
-                      color: r.status === "Active" ? "#69B578" : "#9A8F84",
-                    }}
-                  >
-                    {r.status}
-                  </p>
-                </div>
-              ))}
-            </div>
           </div>
 
           {/* Right — stats grid */}
@@ -265,6 +240,34 @@ export default function DistributionPage() {
                 <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-[#9A8F84]">
                   {s.label}
                 </span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Map + region list */}
+        <div className="mt-20 md:mt-28 bg-[#1C1814] px-5 py-10 md:px-12 md:py-14">
+          <div className="flex flex-wrap items-baseline justify-between gap-4 mb-8 md:mb-10">
+            <p className="font-mono text-[8px] uppercase tracking-[0.28em] text-[#9A8F84]">
+              Routes from Kathmandu
+            </p>
+            <p className="flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.18em] text-[#69B578]">
+              <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#69B578]" />
+              {LOCATION_COUNT} locations · all active
+            </p>
+          </div>
+
+          <CoverageMap />
+
+          <div className="mt-10 md:mt-12 grid grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-8 border-t border-[#FAF8F5]/10 pt-8">
+            {REGIONS.map((r) => (
+              <div key={r.group}>
+                <p className="font-mono text-[8px] uppercase tracking-[0.24em] text-[#9A8F84] mb-3">
+                  {r.group}
+                </p>
+                <p className="font-playfair italic text-[#FAF8F5] text-[16px] leading-[1.7]">
+                  {r.places.join(" · ")}
+                </p>
               </div>
             ))}
           </div>

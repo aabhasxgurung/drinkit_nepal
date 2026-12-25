@@ -317,6 +317,7 @@ const products = [
       "A soft, approachable red from Sula's estate vineyards in Nashik. Ripe plum and red berry fruit with gentle tannins and a smooth, rounded finish, an easy-drinking Merlot made for everyday meals.",
     image: C.sulaMerlot,
     volume: "750ml",
+    alcoholPercentage: "13% ABV",
     country: "India",
     region: "Nashik Valley, Maharashtra, India",
     flavors: "Ripe Plum, Red Cherry, Blackberry, Mild Spice, Vanilla",
@@ -324,6 +325,8 @@ const products = [
       "Deep ruby red. Aromas of ripe plum and red berries with a hint of spice. Medium-bodied and fruit-forward on the palate, with soft, supple tannins and a smooth, gently spiced finish.",
     servingSuggestion:
       "Serve slightly below room temperature at 16–18°C. Pairs well with grilled meats, mutton curry, pasta in tomato sauce, and mild cheeses.",
+    priceWholesale: 1995.45,
+    priceMrp: 2195,
     awards: [],
     grapeVarietal: "100% Merlot",
     pairings: ["Grilled meats", "Mutton curry", "Tomato-based pasta", "Mild cheeses"],
@@ -342,6 +345,7 @@ const products = [
       "A fragrant, aromatic white from Sula's Nashik vineyards. Muscat's signature floral perfume of rose petal and orange blossom leads into juicy grape and stone fruit, fresh, lightly off-dry, and easy to love.",
     image: C.sulaMuscatBlanc,
     volume: "750ml",
+    alcoholPercentage: "7.5% ABV",
     country: "India",
     region: "Nashik Valley, Maharashtra, India",
     flavors: "Rose Petal, Orange Blossom, Fresh Grape, Peach, Lychee",
@@ -349,6 +353,8 @@ const products = [
       "Pale straw. Intensely aromatic nose of rose petal, orange blossom, and fresh grapes. Light-bodied with juicy peach and lychee, a touch of sweetness balanced by crisp acidity, and a clean floral finish.",
     servingSuggestion:
       "Serve well chilled at 8–10°C. Lovely as an aperitif and with spicy Asian dishes, fruit salads, and light desserts.",
+    priceWholesale: 1995.45,
+    priceMrp: 2195,
     awards: [],
     grapeVarietal: "100% Muscat Blanc",
     pairings: ["Spicy Asian dishes", "Thai curries", "Fruit salads", "Light desserts"],
@@ -376,7 +382,7 @@ const products = [
       "Aromas of tropical fruit with hints of honey and beeswax. Off-dry palate with ripe guava and lychee, balanced by refreshing acidity. Clean, fruit-forward finish that lingers gently.",
     servingSuggestion:
       "Serve chilled at 8–10°C. Pairs beautifully with light salads, fried seafood, vegetarian Indian dishes, and Gujarati thali.",
-    priceWholesale: 1995,
+    priceWholesale: 1995.45,
     priceMrp: 2195,
     priceNote: "375ml — NPR 1,210",
     awards: [],
@@ -445,7 +451,7 @@ const products = [
       "Deep ruby. Aromas of dark cherry, blackberry, and black pepper with mocha undertones. Medium-full body with silky tannins and an earthy, persistent finish.",
     servingSuggestion:
       "Serve at 16–18°C. An excellent partner for barbecued meats, chicken tikka masala, rajma masala, and mutton roganjosh.",
-    priceWholesale: 1995,
+    priceWholesale: 1995.45,
     priceMrp: 2195,
     priceNote: "375ml — NPR 1,210",
     awards: [],
@@ -610,7 +616,7 @@ const products = [
       "Bright pink. Fresh cranberry and citrus on the nose. Off-dry palate with juicy strawberry and stone fruit, crisp acidity, and a clean, refreshing finish.",
     servingSuggestion:
       "Serve well chilled. Great with salad, Chinese appetizers, Indian pakoras, and chicken or paneer chilli.",
-    priceWholesale: 1995,
+    priceWholesale: 1995.45,
     priceMrp: 2195,
     awards: [],
     grapeVarietal: "100% Zinfandel",
@@ -643,7 +649,7 @@ const products = [
       "Aromas of red berries, blackberry, and dark plum with hints of cinnamon. Medium-bodied with soft tannins, vibrant fruitiness, and a clean, easy finish.",
     servingSuggestion:
       "Serve at 16°C. Naturally food-friendly, works with curries, cold cuts, spicy noodles, and teriyaki.",
-    priceWholesale: 1995,
+    priceWholesale: 1995.45,
     priceMrp: 2195,
     priceNote: "375ml — NPR 1,210",
     awards: [],
@@ -674,8 +680,8 @@ const products = [
       "Intensely sweet dark cherry flavor with a rich, thick syrup. Notes of almond and subtle bitterness from the marasca skin give balance. Concentrated and complex, nothing like a grocery store cherry.",
     servingSuggestion:
       "The essential garnish for Manhattans, Old Fashioneds, and Whiskey Sours. Also extraordinary over vanilla ice cream or folded into a clafoutis.",
-    priceWholesale: 2020.96,
-    priceMrp: 2223.1,
+    priceWholesale: 2080.6,
+    priceMrp: 2288.66,
     awards: [],
     pairings: [],
     highlights: [
@@ -703,8 +709,8 @@ const products = [
       "Crystal clear. Distinctive marasca cherry distillate on the nose with roasted nuttiness and a strong spirit character. Smooth but sharp on the palate, dark chocolate, vanilla, and a bright orange marmalade note. Long, complex finish.",
     servingSuggestion:
       "Essential in the Aviation, Hemingway Daiquiri, and Tuxedo. Can be served straight over ice as a digestif, or used to macerate fruit for dessert.",
-    priceWholesale: 6120.5,
-    priceMrp: 6732.6,
+    priceWholesale: 6304.55,
+    priceMrp: 6935,
     awards: ["Gold - International Spirits Challenge"],
     pairings: [],
     highlights: [
@@ -733,8 +739,8 @@ const products = [
       "Intensely sweet with a bold, clean anise character on the nose. Syrupy mouthfeel with rich liquorice and fennel. Long, warming herbal finish that lingers.",
     servingSuggestion:
       "The classic ritual: serve neat at room temperature with three coffee beans ('con la mosca'), light briefly, extinguish, swirl, and sip. Also works beautifully in coffee cocktails.",
-    priceWholesale: 5865.1,
-    priceMrp: 6451.6,
+    priceWholesale: 5981.82,
+    priceMrp: 6580,
     awards: [],
     pairings: [],
     highlights: [
@@ -760,8 +766,8 @@ const products = [
       "Bright red with an intense herbal and citrus aroma. Complex gentian bitterness balanced with blood orange and sweet herbs on the palate. Persistent, gently bitter finish with a clean herbal warmth.",
     servingSuggestion:
       "The foundation of a proper Negroni or Boulevardier. Equally excellent over ice with soda and an orange slice as a standalone aperitif.",
-    priceWholesale: 5220.9,
-    priceMrp: 5743,
+    priceWholesale: 5376.36,
+    priceMrp: 5914,
     awards: [],
     pairings: [],
     highlights: [
@@ -790,8 +796,8 @@ const products = [
       "Vibrant orange-amber. Zesty orange marmalade and grapefruit on the nose with a floral, herbal lift. Lightly bitter palate with a clean, refreshing finish that invites the next sip.",
     servingSuggestion:
       "Build the classic Aperitivo Spritz: 3 parts Prosecco, 2 parts Luxardo Aperitivo, 1 part soda. Serve over ice with an orange wheel. Lower ABV than Aperol.",
-    priceWholesale: 4445.2,
-    priceMrp: 4889.7,
+    priceWholesale: 4578.18,
+    priceMrp: 5036,
     awards: [],
     pairings: [],
     highlights: [
@@ -818,8 +824,8 @@ const products = [
       "Intense cherry-red. Aroma of freshly squeezed cherry juice with a warming pepper note. Thick and syrupy on the palate, concentrated cherry jam flavor with fruit tartness partially cutting the sweetness. Warm, spiced finish.",
     servingSuggestion:
       "Key ingredient in the Blood & Sand and Singapore Sling. A Cherry Negroni built with this is extraordinary. Also excellent drizzled over vanilla panna cotta.",
-    priceWholesale: 5566.6,
-    priceMrp: 6123.3,
+    priceWholesale: 5732.73,
+    priceMrp: 6306,
     awards: [],
     pairings: [],
     highlights: [
@@ -844,8 +850,8 @@ const products = [
       "Crystal clear with vibrant orange and mandarin aromas. Smooth, rounded citrus flavor on the palate with a natural sweetness and a clean, dry orange finish. More depth than most triple secs.",
     servingSuggestion:
       "Essential in a Margarita, Cosmopolitan, White Lady, and Sidecar. Use anywhere Cointreau is called for, and at a higher ABV it carries further in the glass.",
-    priceWholesale: 5363.3,
-    priceMrp: 5899.7,
+    priceWholesale: 5363.64,
+    priceMrp: 5900,
     awards: [],
     pairings: [],
     highlights: [
@@ -871,8 +877,8 @@ const products = [
       "Rich, lightly syrupy. Intense toasted hazelnut on the nose with cocoa and warm biscuit. Walnut, almond, and mocha notes on the palate, with hints of vanilla and citrus. Long, indulgent finish.",
     servingSuggestion:
       "Serve neat as a digestif over a single ice cube. Excellent in espresso cocktails and extraordinary poured warm over vanilla gelato.",
-    priceWholesale: 5490.3,
-    priceMrp: 6039.3,
+    priceWholesale: 5654.55,
+    priceMrp: 6220,
     awards: [],
     pairings: [],
     highlights: [
@@ -898,8 +904,8 @@ const products = [
       "Brilliant green, going milky white on the louche. Intense herbal and anise aromatics with a distinctly medicinal, complex nose. Bold anise leads the palate with wormwood bitterness, fennel, and a long herbal finish.",
     servingSuggestion:
       "Pour 30ml into a glass. Place a sugar cube on a slotted spoon. Slowly drip 90ml of ice-cold water over the cube to trigger the louche. A few drops in a Sazerac or Corpse Reviver No. 2 are transformative.",
-    priceWholesale: 8500.5,
-    priceMrp: 9350.6,
+    priceWholesale: 8500,
+    priceMrp: 9350,
     awards: [],
     pairings: [],
     highlights: [
@@ -927,8 +933,8 @@ const products = [
       "Tart rhubarb and earthy bitter herbs on the nose. Fresh and slightly sweet on entry, turning drier with gentian bitterness mid-palate. Clean, mildly bitter finish.",
     servingSuggestion:
       "Add a few dashes to a whiskey sour for a tart twist. Works in Negroni variations and Aperol Spritz substitutions. Try it with prosecco and soda.",
-    priceWholesale: 2975.9,
-    priceMrp: 3273.5,
+    priceWholesale: 3063.64,
+    priceMrp: 3370,
     awards: [],
     pairings: [],
     highlights: [
@@ -953,8 +959,8 @@ const products = [
       "Floral chamomile tea aroma with a light honey sweetness. Soft and approachable on the palate with gentle herbal bitterness. Clean, subtly floral finish.",
     servingSuggestion:
       "Pairs beautifully with gin in a White Negroni variation. Add to gin and tonic for a floral dimension, or sip straight over ice as a gentle aperitif.",
-    priceWholesale: 2975.9,
-    priceMrp: 3273.5,
+    priceWholesale: 3063.64,
+    priceMrp: 3370,
     awards: [],
     pairings: [],
     highlights: [
@@ -979,8 +985,8 @@ const products = [
       "Bright orange peel on the nose with a clean zesty lift. Orange marmalade on the palate balanced by herbal bitterness. Dry, clean, citrus-driven finish.",
     servingSuggestion:
       "Excellent in a Spritz with prosecco and soda. Add to a gin and tonic for citrus depth, or use in any cocktail where you'd reach for a citrus bitter.",
-    priceWholesale: 2975.9,
-    priceMrp: 3273.5,
+    priceWholesale: 3063.64,
+    priceMrp: 3370,
     awards: [],
     pairings: [],
     highlights: [
@@ -1005,8 +1011,8 @@ const products = [
       "Intense roasted coffee and dark chocolate on the nose. Rich espresso on the palate with herbal bitterness and a hint of cocoa. Long, warming, coffee-driven finish.",
     servingSuggestion:
       "The foundation of a proper Espresso Martini or Coffee Negroni. Excellent poured over vanilla ice cream, or stirred into an Old Fashioned with bourbon.",
-    priceWholesale: 2975.9,
-    priceMrp: 3273.5,
+    priceWholesale: 3063.64,
+    priceMrp: 3370,
     awards: [],
     pairings: [],
     highlights: [
@@ -1034,6 +1040,8 @@ const products = [
       "Fresh juniper and citrus peel on the nose. Dry and crisp on the palate, with coriander spice and a light floral lift. Clean, long, gently peppery finish.",
     servingSuggestion:
       "Stir into a classic Dry Martini or build a Negroni with Luxardo Bitter Rosso. In a G&T, serve with premium tonic and a twist of lemon.",
+    priceWholesale: 5454.55,
+    priceMrp: 6000,
     awards: [],
     pairings: [],
     highlights: [
@@ -1061,6 +1069,8 @@ const products = [
       "Crystal clear with a herbal, citrus-peel aroma. Bittersweet on the palate, with wormwood and gentian balanced by soft citrus. Dry, lingering bitter finish.",
     servingSuggestion:
       "The base of a White Negroni with gin and dry vermouth. Also excellent long over ice with tonic or soda and a lemon twist.",
+    priceWholesale: 5532.73,
+    priceMrp: 6086,
     awards: [],
     pairings: [],
     highlights: [
@@ -1085,6 +1095,8 @@ const products = [
       "Vivid green. Intensely herbal on the nose with mint and anise. Sweet and aromatic on the palate, with a warm, lingering herbal finish.",
     servingSuggestion:
       "Serve chilled as a digestif, or use as the herbal liqueur in a Last Word or other classic green-liqueur cocktails.",
+    priceWholesale: 6086.36,
+    priceMrp: 6695,
     awards: [],
     pairings: [],
     highlights: [
@@ -1111,8 +1123,8 @@ const products = [
       "Velvety smooth on the nose with rich cream and cocoa. The palate delivers warm Irish whiskey, chocolate toffee, and a hint of vanilla. Long, luscious finish with lingering cream.",
     servingSuggestion:
       "Serve neat over ice, stirred into coffee, or blended into a Mudslide. Also extraordinary poured over vanilla ice cream as a simple dessert.",
-    priceWholesale: 4449.99,
-    priceMrp: 4894.99,
+    priceWholesale: 4450,
+    priceMrp: 4895,
     awards: [],
     pairings: ["Coffee", "Dark chocolate", "Vanilla ice cream"],
     highlights: [
@@ -1138,8 +1150,8 @@ const products = [
       "Sweet white chocolate and cream on the nose with a warm whiskey underpinning. Rich and indulgent on the palate, cocoa butter, vanilla, and cream in perfect balance. Long, sweet, creamy finish.",
     servingSuggestion:
       "Serve chilled over ice or use as a base for dessert cocktails. Extraordinary poured over strawberry or vanilla ice cream.",
-    priceWholesale: 4449.99,
-    priceMrp: 4894.99,
+    priceWholesale: 4450,
+    priceMrp: 4895,
     awards: [],
     pairings: ["White chocolate desserts", "Vanilla ice cream", "Coffee"],
     highlights: [
@@ -1167,8 +1179,8 @@ const products = [
       "Clear to light-coloured with visible carbonation. Sweet and fruity on the nose and palate, with a slight fizz carrying the flavour and a clean, quick finish.",
     servingSuggestion:
       "Serve well chilled straight from the bottle. Best over ice on a hot day, or as a ready-made mixer base with lime and soda.",
-    priceWholesale: 509.31,
-    priceMrp: 560,
+    priceWholesale: 509.3,
+    priceMrp: 560.23,
     awards: [],
     pairings: ["Spiced street food", "Grilled meats", "Indian snacks"],
     highlights: [
@@ -1196,7 +1208,7 @@ const products = [
       "Complex herbal aromatics from a base of 40+ herbs and botanicals. Sweet and herbal on entry, turning fruity mid-palate, with spicy notes lifting a long, warming finish.",
     servingSuggestion:
       "Serve chilled as a shot straight from the twin-necked bottle, or over ice as a herbal digestif. Also mixes well with cola, ginger beer, or citrus soda.",
-    priceWholesale: 6431.81,
+    priceWholesale: 6431.82,
     priceMrp: 7075,
     awards: [],
     pairings: ["Light snacks", "Spiced appetizers", "Grilled meats"],
@@ -1225,8 +1237,8 @@ const products = [
       "Subtle, elegant aromas of peach pulp, yellow apples, and white flowers. The palate is light and clean with vibrant lemon, green apple, and melon, balanced acidity, and a mineral, spring-water-like finish.",
     servingSuggestion:
       "Serve well chilled at 8–10°C. Delicious as an aperitivo, and pairs with light seafood, chicken, and rich, creamy pasta dishes.",
-    priceWholesale: 3181,
-    priceMrp: 3500,
+    priceWholesale: 3200,
+    priceMrp: 3520,
     awards: ["Gold - Asia Wine Trophy 2023", "Gold - Mundus Vini 2023"],
     grapeVarietal: "100% Pinot Grigio",
     pairings: ["Light seafood", "Grilled chicken", "Creamy pasta", "Aperitivo"],
@@ -1281,8 +1293,8 @@ const products = [
       "Aromas of spiced peach, golden raisin, and honeysuckle. Vibrant and spritzy with a fruity-sweet medium body, finishing on green apple, white nut, and a delicate chalky note. Unoaked and refreshingly clean.",
     servingSuggestion:
       "Serve well chilled at 6–8°C. A versatile sweet sipper, pair with spicy Asian dishes, fresh berries, lemon meringue pie, and fruit cobblers.",
-    priceWholesale: 3181,
-    priceMrp: 3500,
+    priceWholesale: 3200,
+    priceMrp: 3520,
     awards: ["Gold - Berliner Wine Trophy 2023"],
     grapeVarietal: "100% Moscato",
     pairings: ["Spicy Asian dishes", "Fresh berries", "Lemon meringue pie", "Fruit cobblers"],
@@ -1309,8 +1321,8 @@ const products = [
       "Deep ruby with bluish reflections. Fruity berry aromas lead to a smooth, rounded palate of dark plum and vanilla with a subtle tobacco note. Balanced body, gentle acidity, and soft tannins on the finish.",
     servingSuggestion:
       "Serve at 16–18°C. A versatile red for grilled meats, pasta with tomato-based sauces, pizza, and medium-aged cheeses.",
-    priceWholesale: 3181,
-    priceMrp: 3500,
+    priceWholesale: 3200,
+    priceMrp: 3520,
     awards: [],
     grapeVarietal: "100% Merlot",
     pairings: ["Grilled meats", "Tomato-based pasta", "Pizza", "Medium-aged cheese"],
@@ -1340,9 +1352,9 @@ const products = [
       "Pale, almost transparent yellow with extremely fine bubbles. Expressive aromas of Granny Smith apple, lime, and white flowers with a touch of toasted brioche. Lively, refreshing attack with creamy mousse and a pleasantly long, fluid finish.",
     servingSuggestion:
       "Serve well chilled at 6–8°C in a flute. A perfect celebratory aperitif, pairs with light seafood, fried appetizers, and soft cheeses. Also an excellent Spritz base.",
-    priceWholesale: 2200,
-    priceMrp: 2420,
     grapeVarietal: "Italian white varietals",
+    priceWholesale: 2330,
+    priceMrp: 2563,
     awards: [],
     pairings: ["Light seafood", "Fried appetizers", "Soft cheeses", "Aperitivo"],
     highlights: [
@@ -1370,8 +1382,8 @@ const products = [
       "Radiant pale golden hue. Delicious balance of pear drops, white peach, and hints of elderflower on the nose. Crisp and fresh on the palate with good mouth-feel and a lovely balance of fruit and acidity.",
     servingSuggestion:
       "Serve chilled at 8–10°C. Pairs with light salads, grilled fish, chicken, and antipasti, or simply as a crisp aperitif.",
-    priceWholesale: 2150,
-    priceMrp: 2365,
+    priceWholesale: 2180,
+    priceMrp: 2398,
     awards: [],
     grapeVarietal: "100% Pinot Grigio",
     pairings: ["Grilled fish", "Light salads", "Antipasti", "Chicken dishes"],
@@ -1398,8 +1410,8 @@ const products = [
       "Pale straw yellow. Delicate aromas of white flowers, apple, and citrus. Zesty and fresh on the palate with white peach, a saline mineral streak, and Soave's signature bitter-almond note on the finish.",
     servingSuggestion:
       "Serve chilled at 6–8°C. A natural partner for seafood risotto, grilled white fish, fresh cheeses, and light vegetarian dishes.",
-    priceWholesale: 2150,
-    priceMrp: 2365,
+    priceWholesale: 2180,
+    priceMrp: 2398,
     awards: [],
     grapeVarietal: "Garganega",
     pairings: ["Seafood risotto", "Grilled white fish", "Fresh cheeses", "Light vegetarian dishes"],
@@ -1426,8 +1438,8 @@ const products = [
       "Bright straw yellow. Inviting aromas of yellow apple, melon, and white blossom. Soft and rounded on the palate with ripe peach and citrus, fresh balancing acidity, and a clean, fruit-driven finish.",
     servingSuggestion:
       "Serve chilled at 8–10°C. Pairs with roast chicken, creamy pasta, grilled prawns, and mild cheeses.",
-    priceWholesale: 2150,
-    priceMrp: 2365,
+    priceWholesale: 2180,
+    priceMrp: 2398,
     awards: [],
     grapeVarietal: "100% Chardonnay",
     pairings: ["Roast chicken", "Creamy pasta", "Grilled prawns", "Mild cheeses"],
@@ -1453,8 +1465,8 @@ const products = [
       "Bright ruby red. Aromas of ripe dark cherry and blackcurrant open up with air, revealing subtle earthy and strawberry notes. Medium-bodied with lively acidity, dusty tannins, and a savory, persistent finish.",
     servingSuggestion:
       "Serve at 16–18°C. Made for Italian food, red meats, lasagne, pizza, and tomato-based dishes.",
-    priceWholesale: 2545,
-    priceMrp: 2800,
+    priceWholesale: 2574.55,
+    priceMrp: 2832,
     awards: [],
     grapeVarietal: "Sangiovese",
     pairings: ["Red meats", "Lasagne", "Pizza", "Tomato-based dishes"],
@@ -1481,8 +1493,8 @@ const products = [
       "Deep ruby red. Ripe blackcurrant and dark plum on the nose with a subtle herbaceous lift. Medium-bodied with smooth, supple tannins, juicy dark fruit, and a warm, gently spiced finish.",
     servingSuggestion:
       "Serve at 16–18°C. Pairs with grilled steak, roast lamb, hard cheeses, and hearty pasta dishes.",
-    priceWholesale: 2150,
-    priceMrp: 2365,
+    priceWholesale: 2180,
+    priceMrp: 2398,
     awards: [],
     grapeVarietal: "100% Cabernet Sauvignon",
     pairings: ["Grilled steak", "Roast lamb", "Hard cheeses", "Hearty pasta"],
